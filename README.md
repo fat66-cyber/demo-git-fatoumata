@@ -1,3 +1,4 @@
 # Demo Git Fatoumata
 Réalisé par Fatoumata LY.
 Ce dépôt est réalisé dans le cadre du TP Git
+Avec Fast-forward j'ai eu une avance rapide
